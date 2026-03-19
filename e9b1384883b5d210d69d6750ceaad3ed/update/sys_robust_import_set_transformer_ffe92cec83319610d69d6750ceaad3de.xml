@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_robust_import_set_transformer">
+    <sys_robust_import_set_transformer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <batch_size>10</batch_size>
+        <description>RTE definition for Safety  Data Mapping</description>
+        <name>Safety  Data Mapping_rte_ihub</name>
+        <properties/>
+        <robust_transform_engine display_value="Safety  Data Mapping_etl_ihub">f3e92cec83319610d69d6750ceaad3dc</robust_transform_engine>
+        <source_table>x_1432872_safety_0_ihub_import_e3e9a0a083719610d69d6750ceaad350</source_table>
+        <sys_class_name>sys_robust_import_set_transformer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2024-11-07 16:48:53</sys_created_on>
+        <sys_id>ffe92cec83319610d69d6750ceaad3de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Safety  Data Mapping_rte_ihub</sys_name>
+        <sys_package display_value="Safety First" source="x_1432872_safety_0">e9b1384883b5d210d69d6750ceaad3ed</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Safety First">e9b1384883b5d210d69d6750ceaad3ed</sys_scope>
+        <sys_update_name>sys_robust_import_set_transformer_ffe92cec83319610d69d6750ceaad3de</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2024-11-07 16:48:53</sys_updated_on>
+        <verbose>false</verbose>
+    </sys_robust_import_set_transformer>
+</record_update>

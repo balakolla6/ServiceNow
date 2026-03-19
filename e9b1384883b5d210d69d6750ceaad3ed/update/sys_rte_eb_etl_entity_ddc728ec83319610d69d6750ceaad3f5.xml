@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rte_eb_etl_entity">
+    <sys_rte_eb_etl_entity action="INSERT_OR_UPDATE">
+        <child_id_field/>
+        <name>IHUB_TARGET_TEMP_x_1432872_safety_0_safety</name>
+        <parent_entity/>
+        <parent_id_field/>
+        <path>Temp_x_1432872_safety_0_safety</path>
+        <run_business_rules>false</run_business_rules>
+        <synchronize_inserts>false</synchronize_inserts>
+        <sys_class_name>sys_rte_eb_etl_entity</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2024-11-07 16:39:26</sys_created_on>
+        <sys_id>ddc728ec83319610d69d6750ceaad3f5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>IHUB_TARGET_TEMP_x_1432872_safety_0_safety</sys_name>
+        <sys_package display_value="Safety First" source="x_1432872_safety_0">e9b1384883b5d210d69d6750ceaad3ed</sys_package>
+        <sys_policy/>
+        <sys_rte_eb_definition display_value="Safety  Data Mapping_etl_ihub">1b77a06483fd5610d69d6750ceaad34c</sys_rte_eb_definition>
+        <sys_scope display_value="Safety First">e9b1384883b5d210d69d6750ceaad3ed</sys_scope>
+        <sys_update_name>sys_rte_eb_etl_entity_ddc728ec83319610d69d6750ceaad3f5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2024-11-07 16:39:26</sys_updated_on>
+        <table/>
+    </sys_rte_eb_etl_entity>
+</record_update>

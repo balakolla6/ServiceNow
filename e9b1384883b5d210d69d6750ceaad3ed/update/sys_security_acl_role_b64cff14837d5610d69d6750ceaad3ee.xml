@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2024-11-07 13:29:29</sys_created_on>
+        <sys_id>b64cff14837d5610d69d6750ceaad3ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1432872_safety_0_safety.x_1432872_safety_0.user</sys_name>
+        <sys_package display_value="Safety First" source="x_1432872_safety_0">e9b1384883b5d210d69d6750ceaad3ed</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Safety First">e9b1384883b5d210d69d6750ceaad3ed</sys_scope>
+        <sys_security_acl display_value="x_1432872_safety_0_safety">7e4cff14837d5610d69d6750ceaad3cf</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_b64cff14837d5610d69d6750ceaad3ee</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2024-11-07 13:29:29</sys_updated_on>
+        <sys_user_role display_value="x_1432872_safety_0.user" name="x_1432872_safety_0.user">bdb1784883b5d210d69d6750ceaad310</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
